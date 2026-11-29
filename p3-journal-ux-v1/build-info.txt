@@ -1,0 +1,10 @@
+work-package: P3-JOURNAL-UX-V1
+source-repo: a0kman/ai-town-adv
+source-pr: https://github.com/a0kman/ai-town-adv/pull/145
+source-branch: feat/p3-journal-ux-v1
+commit: ea5f4865644b908d035d0ec49648c8c4f4c66e25
+save-schema: v11
+base: /ai-town-adv-preview/p3-journal-ux-v1/
+mode: Mock-only
+result: Vite 8.3.8 production build succeeded (127 modules, 0 errors)
+built: 2026-11-29T06:52:04Z
