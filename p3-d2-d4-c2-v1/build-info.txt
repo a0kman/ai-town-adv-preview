@@ -1,0 +1,17 @@
+work-package: P3-D2-D4-C2-V1
+source-repo: a0kman/ai-town-adv
+source-pr: https://github.com/a0kman/ai-town-adv/pull/156
+source-branch: feat/p3-d2-d4-c2
+source-base: da7bb2d8f7c22826a72104f4cca406a360ed8fb4
+commit: 440414b8241997621ca50f37d5534379e9df2061
+save-schema: v12
+mode: Mock-only
+base: /ai-town-adv-preview/p3-d2-d4-c2-v1/
+node: v22.23.5
+vite: 8.3.8
+built: 2026-12-01T12:08:40Z
+modes:
+  - prototype-normal: /ai-town-adv-preview/p3-d2-d4-c2-v1/ (IndexedDB: ai-town-adv)
+  - tiled-poc-normal: /ai-town-adv-preview/p3-d2-d4-c2-v1/?mapMode=tiled-poc (IndexedDB: ai-town-adv-tiled-poc)
+  - prototype-stay-test: /ai-town-adv-preview/p3-d2-d4-c2-v1/?stayTest=1 (IndexedDB: ai-town-adv-stay-test)
+  - tiled-poc-stay-test: /ai-town-adv-preview/p3-d2-d4-c2-v1/?mapMode=tiled-poc&stayTest=1 (IndexedDB: ai-town-adv-tiled-poc-stay-test)
