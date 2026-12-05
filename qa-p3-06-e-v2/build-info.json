@@ -1,0 +1,85 @@
+{
+  "schemaVersion": 2,
+  "managedBy": "ai-town-adv-preview-packager",
+  "mode": "mock-only",
+  "provenance": "controlled-mock-build",
+  "candidatePurpose": "qa-review",
+  "qaEligible": true,
+  "qaEntryPath": "qa.html",
+  "candidateGrade": "qa-review",
+  "releaseEligible": false,
+  "sourceSha": "300ecddf7b13a14f3bbda36587327b42b6a8324a",
+  "gitDirty": false,
+  "basePath": "/ai-town-adv-preview/qa-p3-06-e-v2/",
+  "builtAt": "2026-12-05T10:39:08.624Z",
+  "excludedDiagnostics": [
+    "cross-site-check.html",
+    "dev-live-console.html",
+    "dev-test-console.html"
+  ],
+  "fileCount": 12,
+  "directoryDigest": "6d47305523f7b6d36487810d92a11e745b7f8f6a787c7435900117d2b3bf4e94",
+  "securityScanNote": "Heuristic text scan only; supplements manual/ChatGPT review and does not guarantee detection of all secrets.",
+  "files": [
+    {
+      "path": "assets/adv-pattern.svg",
+      "bytes": 419,
+      "sha256": "a314144f2d5345bac353651046481751dd1b75b38e5dadc7c31ddd0356411313"
+    },
+    {
+      "path": "assets/game-core-Bm7eewcq.css",
+      "bytes": 39350,
+      "sha256": "f753d5d3ba303d3a4325975a415897124235fccc6752e216221d2b8d28f5fd54"
+    },
+    {
+      "path": "assets/game-core-BvBiRmNF.js",
+      "bytes": 1257160,
+      "sha256": "29b94a3aefff5e460591a979be9db03e89e5ae1d1458de5049c94a406c4ea8a9"
+    },
+    {
+      "path": "assets/index-BGRMf_79.js",
+      "bytes": 668,
+      "sha256": "3bd29fff06243d7f289af8ecc231e03d7d5cab7fbe16403a8edcdd45ae3d2e74"
+    },
+    {
+      "path": "assets/modulepreload-polyfill-P2Xu9kJm.js",
+      "bytes": 670,
+      "sha256": "418c206484b89b68ef5f067277831e583fc9193a62aadf4de269acaaeb12a85f"
+    },
+    {
+      "path": "assets/phaser-C831z-fk.js",
+      "bytes": 1367075,
+      "sha256": "b40cd9e96b1604bfdddbd04ec47606e65711998117494f7d64e91c8248cb14e7"
+    },
+    {
+      "path": "assets/qa-BN0W83SA.css",
+      "bytes": 5695,
+      "sha256": "8b3449c06c82ac2a2cbf454a6842ea4c2f734ad268b2c7b28a7583d67484d7d9"
+    },
+    {
+      "path": "assets/qa-BUxT-hL7.js",
+      "bytes": 68247,
+      "sha256": "410af60d6bda676ee1c69fdb353ea42c7ec0585c44c0019283e5c3923d3ace0f"
+    },
+    {
+      "path": "favicon.svg",
+      "bytes": 311,
+      "sha256": "97fcd93a2b6b05555bf5fd81fe8fdda3011d687dc0910f49a4622e3f337a6fd9"
+    },
+    {
+      "path": "index.html",
+      "bytes": 1450,
+      "sha256": "27df075dea07adc06859436378062f57591f6027cbcf06d73419223500ca351e"
+    },
+    {
+      "path": "licenses/phaser-4.2.1-MIT.txt",
+      "bytes": 1100,
+      "sha256": "c3a9ba7e38d4ef33dccf5fdd1046655c63df06714f84776118fe406f43db5cf2"
+    },
+    {
+      "path": "qa.html",
+      "bytes": 1653,
+      "sha256": "ee309176eb4d617e4b8412d9f2ea6e181a363e2b378d99e1fdde93af60c33749"
+    }
+  ]
+}
