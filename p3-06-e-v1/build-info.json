@@ -1,0 +1,57 @@
+{
+  "schemaVersion": 2,
+  "managedBy": "ai-town-adv-preview-packager",
+  "mode": "mock-only",
+  "provenance": "controlled-mock-build",
+  "candidateGrade": "release-review",
+  "releaseEligible": true,
+  "sourceSha": "d99f27fe5f2fc4ce358db6b6a6c08c03c6e8a40b",
+  "gitDirty": false,
+  "basePath": "/ai-town-adv-preview/p3-06-e-v1/",
+  "builtAt": "2026-12-05T09:10:08.558Z",
+  "excludedDiagnostics": [
+    "cross-site-check.html",
+    "dev-live-console.html",
+    "dev-test-console.html"
+  ],
+  "fileCount": 7,
+  "directoryDigest": "d0968d5e6d93196db029367e9317bbce67f30123746f1b91cd830e2f7d1c7418",
+  "securityScanNote": "Heuristic text scan only; supplements manual/ChatGPT review and does not guarantee detection of all secrets.",
+  "files": [
+    {
+      "path": "assets/adv-pattern.svg",
+      "bytes": 419,
+      "sha256": "a314144f2d5345bac353651046481751dd1b75b38e5dadc7c31ddd0356411313"
+    },
+    {
+      "path": "assets/index-B9IMl1jH.js",
+      "bytes": 1251558,
+      "sha256": "fc7a293a839be86d169332b6cb2a29417b04d97438a353b196038fd75e7ca8fa"
+    },
+    {
+      "path": "assets/index-BCWXjlc5.css",
+      "bytes": 37525,
+      "sha256": "9b97ceec09471e7e0964620340ca190b46546c7911bcd55a0ebc6afd1b8325ea"
+    },
+    {
+      "path": "assets/phaser-C831z-fk.js",
+      "bytes": 1367075,
+      "sha256": "b40cd9e96b1604bfdddbd04ec47606e65711998117494f7d64e91c8248cb14e7"
+    },
+    {
+      "path": "favicon.svg",
+      "bytes": 311,
+      "sha256": "97fcd93a2b6b05555bf5fd81fe8fdda3011d687dc0910f49a4622e3f337a6fd9"
+    },
+    {
+      "path": "index.html",
+      "bytes": 1193,
+      "sha256": "5344d17ea417bc3eb9c4a5b44cb700a4d42bcf0d1797a9afec91c8ec6118bba7"
+    },
+    {
+      "path": "licenses/phaser-4.2.1-MIT.txt",
+      "bytes": 1100,
+      "sha256": "c3a9ba7e38d4ef33dccf5fdd1046655c63df06714f84776118fe406f43db5cf2"
+    }
+  ]
+}
