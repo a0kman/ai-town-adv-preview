@@ -1,0 +1,73 @@
+{
+  "assets": [
+    {
+      "id": "npc-cafe-clerk_neutral",
+      "type": "portrait",
+      "npcId": "npc-cafe-clerk",
+      "expression": "neutral",
+      "webp": "webp/npc-cafe-clerk_neutral.webp",
+      "png": "png/npc-cafe-clerk_neutral.png",
+      "size": [
+        768,
+        1024
+      ],
+      "webp_kb": 60.4,
+      "sha256_webp": "191866f8e08332579546fe48e41b2be09e0ed3d9519d7136839a8c2642f37ab0"
+    },
+    {
+      "id": "npc-cafe-clerk_smile",
+      "type": "portrait",
+      "npcId": "npc-cafe-clerk",
+      "expression": "smile",
+      "webp": "webp/npc-cafe-clerk_smile.webp",
+      "png": "png/npc-cafe-clerk_smile.png",
+      "size": [
+        768,
+        1024
+      ],
+      "webp_kb": 59.5,
+      "sha256_webp": "ea6b98e7be471d16cd63a9f47413f4dacbfb0874fbd5ed563073c8430037b122"
+    },
+    {
+      "id": "npc-cafe-clerk_troubled",
+      "type": "portrait",
+      "npcId": "npc-cafe-clerk",
+      "expression": "troubled",
+      "webp": "webp/npc-cafe-clerk_troubled.webp",
+      "png": "png/npc-cafe-clerk_troubled.png",
+      "size": [
+        768,
+        1024
+      ],
+      "webp_kb": 60.1,
+      "sha256_webp": "fa17a3b12a92f0eb98dede028fa5ae35f7a549b426d4c8be7fe99c6ad967b49f"
+    },
+    {
+      "id": "npc-cafe-clerk_refuse",
+      "type": "portrait",
+      "npcId": "npc-cafe-clerk",
+      "expression": "refuse",
+      "webp": "webp/npc-cafe-clerk_refuse.webp",
+      "png": "png/npc-cafe-clerk_refuse.png",
+      "size": [
+        768,
+        1024
+      ],
+      "webp_kb": 60.9,
+      "sha256_webp": "f548d2483caff99565bcc982fd2f941d43dfc8ed82bce56537749c8aba544f29"
+    },
+    {
+      "id": "bg-cafe-day",
+      "type": "background",
+      "placeId": "cafe",
+      "webp": "webp/bg-cafe-day.webp",
+      "png": "png/bg-cafe-day.png",
+      "size": [
+        900,
+        1600
+      ],
+      "webp_kb": 100.3,
+      "sha256_webp": "49c647077b8c9ea975dfedf5c47105bddabc459c342116e860bed80d689b1bd3"
+    }
+  ]
+}
