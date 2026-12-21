@@ -1,0 +1,112 @@
+{
+  "schemaVersion": 2,
+  "managedBy": "ai-town-adv-preview-packager",
+  "mode": "mock-only",
+  "provenance": "controlled-mock-build",
+  "candidateGrade": "release-review",
+  "releaseEligible": true,
+  "sourceSha": "f04904210d4d3cdb891d1b111b51e954320e8f10",
+  "gitDirty": false,
+  "basePath": "/ai-town-adv-preview/p3-08-a-v2/",
+  "builtAt": "2026-12-21T06:03:58.656Z",
+  "excludedDiagnostics": [
+    "cross-site-check.html",
+    "dev-live-console.html",
+    "dev-test-console.html"
+  ],
+  "fileCount": 18,
+  "directoryDigest": "5010bcb2a5eb17c75ce72be26fa04871403b3a8c44a835b11c53d8973c4091cf",
+  "securityScanNote": "Heuristic text scan only; supplements manual/ChatGPT review and does not guarantee detection of all secrets.",
+  "files": [
+    {
+      "path": "assets/adv-pattern.svg",
+      "bytes": 419,
+      "sha256": "a314144f2d5345bac353651046481751dd1b75b38e5dadc7c31ddd0356411313"
+    },
+    {
+      "path": "assets/adv/manifest.json",
+      "bytes": 1943,
+      "sha256": "c9b9c7cd370031d2b13e50ef4da25e08912e536826aeed5804d957fbf7bd9e16"
+    },
+    {
+      "path": "assets/adv/png/bg-cafe-day.png",
+      "bytes": 1590314,
+      "sha256": "c1e59180e6c88895dd6b933a1b24972814c5d89cbac17e3b1e419d5a5918e72a"
+    },
+    {
+      "path": "assets/adv/png/npc-cafe-clerk_neutral.png",
+      "bytes": 520953,
+      "sha256": "45cac252d1cd1ddfe7fc2812e8cc56e885144e2afcdd33236fba3f313ed436e9"
+    },
+    {
+      "path": "assets/adv/png/npc-cafe-clerk_refuse.png",
+      "bytes": 518303,
+      "sha256": "1a55cdb08c4e81fdd041242eae6bd4a84162a96a8a61f4cc14202648eef1e8b4"
+    },
+    {
+      "path": "assets/adv/png/npc-cafe-clerk_smile.png",
+      "bytes": 513115,
+      "sha256": "33283eb5bfd258931af9cecbc31f99322b659e9278f8eaa0df4a3bac704be5fd"
+    },
+    {
+      "path": "assets/adv/png/npc-cafe-clerk_troubled.png",
+      "bytes": 514780,
+      "sha256": "93d6831da1a10f5113eb97581b527923571442b14443bc9de7550da0c8e8947f"
+    },
+    {
+      "path": "assets/adv/webp/bg-cafe-day.webp",
+      "bytes": 102704,
+      "sha256": "49c647077b8c9ea975dfedf5c47105bddabc459c342116e860bed80d689b1bd3"
+    },
+    {
+      "path": "assets/adv/webp/npc-cafe-clerk_neutral.webp",
+      "bytes": 61836,
+      "sha256": "191866f8e08332579546fe48e41b2be09e0ed3d9519d7136839a8c2642f37ab0"
+    },
+    {
+      "path": "assets/adv/webp/npc-cafe-clerk_refuse.webp",
+      "bytes": 62336,
+      "sha256": "f548d2483caff99565bcc982fd2f941d43dfc8ed82bce56537749c8aba544f29"
+    },
+    {
+      "path": "assets/adv/webp/npc-cafe-clerk_smile.webp",
+      "bytes": 60942,
+      "sha256": "ea6b98e7be471d16cd63a9f47413f4dacbfb0874fbd5ed563073c8430037b122"
+    },
+    {
+      "path": "assets/adv/webp/npc-cafe-clerk_troubled.webp",
+      "bytes": 61502,
+      "sha256": "fa17a3b12a92f0eb98dede028fa5ae35f7a549b426d4c8be7fe99c6ad967b49f"
+    },
+    {
+      "path": "assets/index-BB1pfWeq.css",
+      "bytes": 66312,
+      "sha256": "df350fd35d31bdcde016d78132ea5c0eb91d509215cb61a0e6fe714c7160aaef"
+    },
+    {
+      "path": "assets/index-BvD3paDO.js",
+      "bytes": 1593729,
+      "sha256": "0e1933e4913dc7cf57183dc49da4231b6ccfc68aefd78dbe0717884f4b32955b"
+    },
+    {
+      "path": "assets/phaser-C831z-fk.js",
+      "bytes": 1367075,
+      "sha256": "b40cd9e96b1604bfdddbd04ec47606e65711998117494f7d64e91c8248cb14e7"
+    },
+    {
+      "path": "favicon.svg",
+      "bytes": 311,
+      "sha256": "97fcd93a2b6b05555bf5fd81fe8fdda3011d687dc0910f49a4622e3f337a6fd9"
+    },
+    {
+      "path": "index.html",
+      "bytes": 1193,
+      "sha256": "772cc663283efcc57e480afb7bae076114647a7e949342219c591e45504e0f5f"
+    },
+    {
+      "path": "licenses/phaser-4.2.1-MIT.txt",
+      "bytes": 1100,
+      "sha256": "c3a9ba7e38d4ef33dccf5fdd1046655c63df06714f84776118fe406f43db5cf2"
+    }
+  ]
+}
